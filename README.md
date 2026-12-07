@@ -6,7 +6,7 @@
   <table>
     <tr>
       <td align="center" width="240">
-        <img src="avatar.png" width="220" alt="Lucas Costa" />
+        <img src="avatar.jpg" width="220" alt="Lucas Costa" />
       </td>
       <td>
         <pre>
