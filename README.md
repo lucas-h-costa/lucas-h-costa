@@ -74,12 +74,6 @@ Contact:   lucas.h.costa@ufv.br | dacosta.lhm@gmail.com
 </div>
 
 ---
-
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=lucas-h-costa&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8" alt="GitHub Stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucas-h-costa&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8" alt="Top Languages" />
-</div>
-
 <br>
 
 <div align="center">
