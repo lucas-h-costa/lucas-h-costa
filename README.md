@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=lucas-h-costa%40ufv%3A~%24+.%2Ffetch_profile.sh;Geomatics+%26+Hydrographic+Software+Engineer;Acoustic+Positioning+%7C+ASVs+%7C+IHO+S-100;Embedded+Telemetry+%26+Geospatial+Systems" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=lucas-h-costa%40ufv%3A~%24+.%2Ffetch_profile.sh;Geomatics+%26+Hydrographic+analyst;Acoustic+Positioning+%7C+ASVs+%7C+IHO+S-100;Embedded+Telemetry+%26+Geospatial+Systems" alt="Typing SVG" />
 </div>
 
 <div align="center">
@@ -10,7 +10,7 @@
       </td>
       <td>
         <pre>
-lucas-h-costa@gphidro-ufv
+lucas-h-costa@gphidro
 -------------------------
 OS:        Surveying & Cartographic Engineering @ UFV
 Role:      Researcher, Tech Instructor & intern @ GPHIDRO
@@ -67,10 +67,9 @@ Contact:   lucas.h.costa@ufv.br | dacosta.lhm@gmail.com
   <img src="https://img.shields.io/badge/Rasterio-0D1117?style=for-the-badge&logoColor=38BDF8" alt="Rasterio" />
   <img src="https://img.shields.io/badge/TensorFlow-0D1117?style=for-the-badge&logo=tensorflow&logoColor=FF6F00" alt="TensorFlow" />
   <img src="https://img.shields.io/badge/Keras-0D1117?style=for-the-badge&logo=keras&logoColor=D00000" alt="Keras" />
-  <img src="https://img.shields.io/badge/Streamlit-0D1117?style=for-the-badge&logo=streamlit&logoColor=FE4B4B" alt="Streamlit" />
   <img src="https://img.shields.io/badge/Espressif-0D1117?style=for-the-badge&logo=espressif&logoColor=E7352C" alt="Espressif" />
   <img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F05033" alt="Git" />
-  <img src="https://img.shields.io/badge/VS%20Code-0D1117?style=for-the-badge&logo=visual-studio-code&logoColor=0078D7" alt="VS Code" />
+
 </div>
 
 ---
