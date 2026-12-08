@@ -77,8 +77,7 @@ Contact:   lucas.h.costa@ufv.br | dacosta.lhm@gmail.com
 <br>
 
 <div align="center">
-  <a href="mailto:lucas.h.costa@ufv.br"><img src="https://img.shields.io/badge/UFV%20Email-013172?style=for-the-badge&logo=gmail&logoColor=white" alt="UFV Email" /></a>
-  <a href="mailto:dacosta.lhm@gmail.com"><img src="https://img.shields.io/badge/Personal%20Email-0D1117?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Personal Email" /></a>
+  <a href="mailto:dacosta.lhm@gmail.com"><img src="https://img.shields.io/badge/Personal%20Email-0D1117?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="contact me" /></a>
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:013172,100:0ea5e9&height=100&section=footer" width="100%" />
