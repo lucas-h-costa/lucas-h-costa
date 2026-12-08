@@ -13,16 +13,14 @@
 lucas-h-costa@gphidro-ufv
 -------------------------
 OS:        Surveying & Cartographic Engineering @ UFV
-Role:      Researcher, Tech Instructor & SysAdmin @ GPHIDRO
+Role:      Researcher, Tech Instructor & intern @ GPHIDRO
 Focus:     Hydrography, Geospatial Software & Embedded Systems
 Research:  Acoustic Positioning, ASVs, SBES/MBES/SSS, IHO S-100
 Hardware:  ESP32, RS-232/RS-485, NMEA 0183/2000, Diagnostics
 Core:      Python, QGIS, PostGIS, GDAL, Rasterio, TensorFlow
-Interface: CustomTkinter, Tkinter, Qt, Streamlit
-Workflow:  Git, Conda, OSGeo Shell, VS Code
 Contact:   lucas.h.costa@ufv.br | dacosta.lhm@gmail.com
 
-🟦 🩵 🟩 🟨 🟧 🟥 ⬜</pre>
+🟦  🟩 🟨 🟧 🟥 ⬜</pre>
       </td>
     </tr>
   </table>
@@ -46,11 +44,11 @@ Contact:   lucas.h.costa@ufv.br | dacosta.lhm@gmail.com
     </tr>
     <tr>
       <td width="50%" valign="top">
-        <b>GISNav</b><br>
-        Custom QGIS plugin for real-time hydrographic navigation, data acquisition, and raw acoustic profile processing with interactive A-scope and B-scope visualizations.
+        <b><a href="https://github.com/lucas-h-costa/BitSweep">BitSweep</a></b><br>
+        Quickest way to clean your device. Windows 10/11 data cleaner with 0 dependencies, adless, free. Sweep it all with one click.
       </td>
       <td width="50%" valign="top">
-        <b>MARIS</b><br>
+        <b> <a href="https://github.com/lucas-h-costa/MARIS">MARIS</a></b><br>
         Hydrographic and navigation telemetry simulator for generating and testing NMEA data streams in hardware-in-the-loop and software environments.
       </td>
     </tr>
